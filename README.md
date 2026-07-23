@@ -4,8 +4,6 @@ Rent a room or flat in Kathmandu — **without a broker**. A direct owner-to-ren
 rental marketplace for Nepal. Owners list for free, renters search and reveal
 contact directly. No middlemen, no finder's fees.
 
-Live: https://bhadabinadalal.caffice.com.np
-
 ## Features
 
 - Listings with photos, rent, location, and map (OpenStreetMap / Leaflet)
