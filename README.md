@@ -10,6 +10,8 @@ Most flat-hunting in Kathmandu runs through a chain of agents who each take a
 cut and add no real value. BhadaBinaDalal removes them from the loop — and is
 built from the ground up to keep them out.
 
+![BhadaBinaDalal — find your next home in Kathmandu without a broker](docs/screenshot.png)
+
 ## Features
 
 **For renters**
