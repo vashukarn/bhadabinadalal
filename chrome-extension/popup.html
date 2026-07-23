@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>BhadaBinaDalal capture</title>
+  <style>
+    body { font: 13px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; padding: 16px; width: 320px; color: #0f172a; }
+    h1 { font-size: 14px; font-weight: 700; margin: 0 0 4px; }
+    p.lede { margin: 0 0 12px; color: #64748b; font-size: 11px; }
+    label { display: block; font-size: 11px; font-weight: 600; margin: 10px 0 4px; color: #334155; }
+    input { width: 100%; padding: 7px 9px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 12px; box-sizing: border-box; }
+    button { margin-top: 14px; width: 100%; padding: 9px 12px; background: #16a34a; color: #fff; border: 0; border-radius: 9999px; font-weight: 600; font-size: 13px; cursor: pointer; }
+    button:hover { background: #15803d; }
+    .status { margin-top: 8px; font-size: 11px; }
+    .ok { color: #15803d; }
+    .err { color: #b91c1c; }
+    .footer { margin-top: 14px; padding-top: 10px; border-top: 1px solid #e2e8f0; font-size: 11px; color: #64748b; }
+    a { color: #15803d; }
+  </style>
+</head>
+<body>
+  <h1>BhadaBinaDalal capture</h1>
+  <p class="lede">Set the base URL and the intake token from your <code>.env</code>.</p>
+
+  <label for="baseUrl">Base URL</label>
+  <input id="baseUrl" type="url" placeholder="https://bhadabinadalal.com">
+
+  <label for="token">Intake token</label>
+  <input id="token" type="password" placeholder="From INTAKE_API_TOKEN in .env">
+
+  <label for="email">Your email (optional, for attribution)</label>
+  <input id="email" type="email" placeholder="you@example.com">
+
+  <button id="save">Save &amp; test connection</button>
+  <div id="status" class="status"></div>
+
+  <div class="footer">
+    Browse a Facebook rental group, click <strong>+ Send to BhadaBinaDalal</strong> on any post.
+    Process captures at <code>/admin/intake/bulk</code>.
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

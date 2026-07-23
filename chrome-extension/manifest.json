@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "BhadaBinaDalal — Listing capture",
+  "version": "0.1.0",
+  "description": "Capture rental listings from Facebook groups + Hamrobazar and send them to BhadaBinaDalal for bulk intake.",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "host_permissions": [
+    "https://*.facebook.com/*",
+    "https://hamrobazar.com/*",
+    "https://*.hamrobazar.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "BhadaBinaDalal capture",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.facebook.com/*",
+        "https://m.facebook.com/*",
+        "https://*.hamrobazar.com/*"
+      ],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  }
+}

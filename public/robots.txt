@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /login
+Disallow: /register
+Disallow: /verify-phone
+Disallow: /dashboard
+Disallow: /owner/
+Disallow: /saved
+Disallow: /livewire/
+
+Sitemap: /sitemap.xml
